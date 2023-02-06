@@ -1,5 +1,6 @@
 # Studieteknik
 
+ 
  [**Se målpind**](https://github.com/LeifSoelvason/Studieteknik/wiki/M%C3%A5lpind)
 
 ###  Mark Down: [Tutorial](https://www.markdowntutorial.com/)
@@ -11,7 +12,6 @@
 * ##### [Blockquotes](https://github.com/LeifSoelvason/Studieteknik/blob/8983a0989ff6ed92e21c6342f226a43de805add4/Blockquotes.png)
 * ##### [Lists](https://github.com/LeifSoelvason/Studieteknik/blob/9557c79c009fb2bc57b06f8c93873366df5bac76/Lists.png)
 * ##### [Paragraphs](https://github.com/LeifSoelvason/Studieteknik/blob/f6430153bef1379fcecf6d34c85642dcd1f37486/Paragraphs.png)
-
 
 
 
