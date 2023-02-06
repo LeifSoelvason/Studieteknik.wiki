@@ -1,6 +1,6 @@
 # Studieteknik
 
-##[Se målpind](https://github.com/LeifSoelvason/Studieteknik/wiki/M%C3%A5lpind)
+[**Se målpind**](https://github.com/LeifSoelvason/Studieteknik/wiki/M%C3%A5lpind)
 
 ###  Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
@@ -15,4 +15,4 @@
 
 
 
-##[My board](https://github.com/users/LeifSoelvason/projects/1/views/1)
+[**My board**](https://github.com/users/LeifSoelvason/projects/1/views/1)
