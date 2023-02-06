@@ -4,5 +4,5 @@
 
 ###  Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
-* ### [Italic and Bold](https://github.com/LeifSoelvason/Studieteknik/blob/30db4608c746259bebcbe7307e7695e0ff223e7a/Italics%20and%20Bold.png)
-* ### [Headers](https://github.com/LeifSoelvason/Studieteknik/blob/89ac0ea33d6e90ee7f70d71cf2201b08440f44e9/Headers.png)
+* ##### [Italic and Bold](https://github.com/LeifSoelvason/Studieteknik/blob/30db4608c746259bebcbe7307e7695e0ff223e7a/Italics%20and%20Bold.png)
+* ##### [Headers](https://github.com/LeifSoelvason/Studieteknik/blob/89ac0ea33d6e90ee7f70d71cf2201b08440f44e9/Headers.png)
