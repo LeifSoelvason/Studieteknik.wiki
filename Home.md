@@ -7,3 +7,4 @@
 * ##### [Italic and Bold](https://github.com/LeifSoelvason/Studieteknik/blob/30db4608c746259bebcbe7307e7695e0ff223e7a/Italics%20and%20Bold.png)
 * ##### [Headers](https://github.com/LeifSoelvason/Studieteknik/blob/89ac0ea33d6e90ee7f70d71cf2201b08440f44e9/Headers.png)
 * ##### [Links](https://github.com/LeifSoelvason/Studieteknik/blob/58964abc6fa5ae0c0c89cdeb49128d2c2768d4e4/Links.png)
+* ##### [Images](https://github.com/LeifSoelvason/Studieteknik/blob/1e6768db7836cc89789724866965429335796dcc/Images.png)
