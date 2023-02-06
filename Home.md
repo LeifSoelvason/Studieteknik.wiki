@@ -4,4 +4,4 @@
 
 ###  Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
-* ### ![Italics and Bold](Italics and Bold.png)
+* ### [Italic and Bold](https://github.com/LeifSoelvason/Studieteknik/blob/30db4608c746259bebcbe7307e7695e0ff223e7a/Italics%20and%20Bold.png)
