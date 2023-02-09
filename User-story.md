@@ -1,2 +1,0 @@
-### As a student or teacher, I need to be able to search by Class or Student or Teacher in order to find relevant information about them.
-Examble: I want to be able to search by Class, so i can get information on how many students attends along with their names.
