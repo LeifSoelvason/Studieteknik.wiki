@@ -22,6 +22,14 @@
 
 <br>
 
+## "10 steps to earning awesome grades" by Thomas Frank:
+
+* #### [Presentation, slides](https://docs.google.com/presentation/d/1NJ1Tdz34rpEyP8iMa7QZhmqnll32JArM/edit?usp=sharing&ouid=109843686514858189491&rtpof=true&sd=true)
+
+* #### [Notes](https://docs.google.com/document/d/1pKhn4osJpceofrFy9NnRl6owxd78VSVm6sCSk8UKZZg/edit?usp=sharing)
+
+<br>
+
 ### Softwareudviklingsmodel:
 
 * #### [1) Agile](https://github.com/LeifSoelvason/Studieteknik/wiki/Agile.) 
@@ -38,14 +46,6 @@
 * #### in order to find relevant information about them.
 
 ![](https://github.com/TEC-joel/StudieteknikH1/blob/main/userstory.png?raw=true)
-
-<br>
-
-## "10 steps to earning awesome grades" by Thomas Frank:
-
-* #### [Presentation, slides](https://docs.google.com/presentation/d/1NJ1Tdz34rpEyP8iMa7QZhmqnll32JArM/edit?usp=sharing&ouid=109843686514858189491&rtpof=true&sd=true)
-
-* #### [Notes](https://docs.google.com/document/d/1pKhn4osJpceofrFy9NnRl6owxd78VSVm6sCSk8UKZZg/edit?usp=sharing)
 
 <br>
 
