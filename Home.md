@@ -27,9 +27,10 @@
 
 ### [User story](https://github.com/LeifSoelvason/Studieteknik/wiki/User-story) for søgemaskinen for H1 forløb:
 
-![](https://github.com/TEC-joel/StudieteknikH1/blob/main/userstory.png?raw=true)
 
 * #### As a student or teacher, 
 * #### I need to be able to search by Class or Student or Teacher
 * #### in order to find relevant information about them.
+
+![](![](https://github.com/TEC-joel/StudieteknikH1/blob/main/userstory.png?raw=true))
 
