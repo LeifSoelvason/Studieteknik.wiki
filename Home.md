@@ -3,6 +3,9 @@
  
 [Se målpind](https://github.com/LeifSoelvason/Studieteknik/wiki/M%C3%A5lpind)
 
+<br>
+<br>
+
 ###  Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
 * ##### [Italic and Bold](https://github.com/LeifSoelvason/Studieteknik/blob/30db4608c746259bebcbe7307e7695e0ff223e7a/Italics%20and%20Bold.png)
