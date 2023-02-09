@@ -34,3 +34,8 @@
 
 ![](https://github.com/TEC-joel/StudieteknikH1/blob/main/userstory.png?raw=true)
 
+
+## "10 steps to earning awesome grades" by Thomas Frank:
+
+* #### [PowerPoint](https://docs.google.com/presentation/d/1NJ1Tdz34rpEyP8iMa7QZhmqnll32JArM/edit?usp=sharing&ouid=109843686514858189491&rtpof=true&sd=true)
+
