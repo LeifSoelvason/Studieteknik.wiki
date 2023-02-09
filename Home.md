@@ -20,5 +20,5 @@
 
 ### Softwareudviklingsmodel
 
-* #### [Agile](https://github.com/LeifSoelvason/Studieteknik/wiki/Agile) 
-* #### [Agile](https://github.com/LeifSoelvason/Studieteknik/wiki/2)-Agile)
+* #### [1) Agile](https://github.com/LeifSoelvason/Studieteknik/wiki/Agile) 
+* #### [2) Agile](https://github.com/LeifSoelvason/Studieteknik/wiki/2)-Agile)
