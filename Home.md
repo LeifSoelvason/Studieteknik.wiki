@@ -21,7 +21,6 @@
 [My board](https://github.com/users/LeifSoelvason/projects/1/views/1)
 
 <br>
-<br>
 
 ### Softwareudviklingsmodel:
 
@@ -29,6 +28,7 @@
 * #### [2) Agile](https://github.com/LeifSoelvason/Studieteknik/wiki/Agile..)
 * #### [3) Waterfall Model](https://github.com/LeifSoelvason/Studieteknik/wiki/Waterfall-model)
 
+<br>
 
 ### [User story](https://github.com/LeifSoelvason/Studieteknik/wiki/User-story) for søgemaskinen for H1 forløb:
 
