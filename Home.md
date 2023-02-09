@@ -5,7 +5,6 @@
 
 <br>
 
-
 ###  Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
 * ##### [Italic and Bold](https://github.com/LeifSoelvason/Studieteknik/blob/30db4608c746259bebcbe7307e7695e0ff223e7a/Italics%20and%20Bold.png)
@@ -16,7 +15,7 @@
 * ##### [Lists](https://github.com/LeifSoelvason/Studieteknik/blob/9557c79c009fb2bc57b06f8c93873366df5bac76/Lists.png)
 * ##### [Paragraphs](https://github.com/LeifSoelvason/Studieteknik/blob/f6430153bef1379fcecf6d34c85642dcd1f37486/Paragraphs.png)
 
-
+<br>
 <br>
 
 [My board](https://github.com/users/LeifSoelvason/projects/1/views/1)
