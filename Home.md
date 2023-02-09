@@ -52,3 +52,4 @@
 ### Første sprint - Onsdag:
 
 * #### [Backlog](https://github.com/LeifSoelvason/Studieteknik/blob/00a6f84e09e3ae97bd7053b4d18d0f5adf26d4d1/Backlog.docx)
+* #### [Use case diagram ](https://github.com/LeifSoelvason/Studieteknik/blob/00a6f84e09e3ae97bd7053b4d18d0f5adf26d4d1/Backlog.docx)
