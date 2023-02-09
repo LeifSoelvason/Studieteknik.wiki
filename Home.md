@@ -30,7 +30,7 @@
 
 <br>
 
-### [User story](https://github.com/LeifSoelvason/Studieteknik/wiki/User-story) for søgemaskinen for H1 forløb:
+### User story for søgemaskinen for H1 forløb:
 
 
 * #### As a student or teacher, 
