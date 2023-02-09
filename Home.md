@@ -53,3 +53,4 @@
 
 * #### [Backlog](https://github.com/LeifSoelvason/Studieteknik/blob/00a6f84e09e3ae97bd7053b4d18d0f5adf26d4d1/Backlog.docx)
 * #### [Use case diagram ](https://github.com/LeifSoelvason/Studieteknik/blob/dbaf9739f14c39caa06fb11836e51dcdbd5e798a/TEC%20Use%20case%20-%20diagram.pdf)
+* #### [Use case beskrivelse ](https://github.com/LeifSoelvason/Studieteknik/blob/dbaf9739f14c39caa06fb11836e51dcdbd5e798a/TEC%20Use%20case%20-%20diagram.pdf)
