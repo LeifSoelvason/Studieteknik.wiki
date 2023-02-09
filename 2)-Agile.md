@@ -1,4 +1,4 @@
-## In a scenario where a large gaming company is developing a new game for a competitive market, it is most likely that the development process would be closer to an Agile approach. Gaming industry is known for its fast-paced and competitive nature, and there is often a need to deliver working software quickly and efficiently, in order to stay ahead of the competition.
+### In a scenario where a large gaming company is developing a new game for a competitive market, it is most likely that the development process would be closer to an Agile approach. Gaming industry is known for its fast-paced and competitive nature, and there is often a need to deliver working software quickly and efficiently, in order to stay ahead of the competition.
 
 An Agile approach would allow the development team to iterate and make changes quickly in response to feedback from stakeholders and the market, and to deliver working software incrementally. This would also allow the team to be more responsive to changes in market conditions and to customer needs.
 
