@@ -20,6 +20,8 @@
 
 [My board](https://github.com/users/LeifSoelvason/projects/1/views/1)
 
+<br>
+<br>
 
 ### Softwareudviklingsmodel:
 
