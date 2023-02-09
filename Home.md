@@ -51,4 +51,4 @@
 
 ### Første sprint - Onsdag:
 
-* #### [Backlog](https://docs.google.com/presentation/d/1NJ1Tdz34rpEyP8iMa7QZhmqnll32JArM/edit?usp=sharing&ouid=109843686514858189491&rtpof=true&sd=true)
+* #### [Backlog](https://github.com/LeifSoelvason/Studieteknik/blob/00a6f84e09e3ae97bd7053b4d18d0f5adf26d4d1/Backlog.docx)
