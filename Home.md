@@ -39,6 +39,7 @@
 
 ![](https://github.com/TEC-joel/StudieteknikH1/blob/main/userstory.png?raw=true)
 
+<br>
 
 ## "10 steps to earning awesome grades" by Thomas Frank:
 
