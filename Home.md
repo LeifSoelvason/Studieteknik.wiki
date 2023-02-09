@@ -47,3 +47,8 @@
 
 * #### [Notes](https://docs.google.com/document/d/1pKhn4osJpceofrFy9NnRl6owxd78VSVm6sCSk8UKZZg/edit?usp=sharing)
 
+<br>
+
+### Første sprint - Onsdag:
+
+* #### [Backlog](https://docs.google.com/presentation/d/1NJ1Tdz34rpEyP8iMa7QZhmqnll32JArM/edit?usp=sharing&ouid=109843686514858189491&rtpof=true&sd=true)
