@@ -60,4 +60,4 @@
 #### Design af UI
 
 * #### [Wireframe](https://github.com/LeifSoelvason/Studieteknik/blob/b19f0b506be3cd22daf354c0b3b1a9be33f21d3b/TEC%20Wireframe.pdf)
-* #### [Mockup]()
+* #### [Mockup](https://github.com/LeifSoelvason/Studieteknik/blob/d2747ab9f4529bc6a1929db52f60f03b933f2ace/TEC%20Mockup.pdf)
