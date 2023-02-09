@@ -59,4 +59,4 @@
 
 #### Design af UI
 
-* #### [Wireframe]()
+* #### [Wireframe](https://github.com/LeifSoelvason/Studieteknik/blob/b19f0b506be3cd22daf354c0b3b1a9be33f21d3b/TEC%20Wireframe.pdf)
