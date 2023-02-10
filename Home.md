@@ -53,7 +53,7 @@
 
 * #### [Backlog](https://github.com/LeifSoelvason/Studieteknik/blob/00a6f84e09e3ae97bd7053b4d18d0f5adf26d4d1/Backlog.docx)
 * #### [Use case diagram ](https://github.com/LeifSoelvason/Studieteknik/blob/a04dd3db8542c52b483fbe55b43012b5442bd93e/TEC%20Use%20case%20-%20diagram.pdf)
-* #### [Use case beskrivelse ](https://github.com/LeifSoelvason/Studieteknik/blob/6e4545c781b85f521d6692dbbd37c11c6a176cd6/TEC%20Use%20Case%20-%20beskrivelse.docx)
+* #### [Use case beskrivelse ](https://github.com/LeifSoelvason/Studieteknik/blob/f6c89211fc19e960736ac201f932ebd56e561ff2/TEC%20Use%20Case%20-%20beskrivelse.docx)
 
 ### Anden sprint - Torsdag:
 
